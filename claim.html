@@ -207,7 +207,12 @@
                 </div>
             </div>
 
-            <p class="top-l bottom-0">Copyright © 2024 Lost and Found Portal. All rights reserved.</p>
+<!-- Year Automatically updated -->
+  <p>Copyright © <span id="year"></span> Lost and Found Portal. All rights reserved.</p>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
         </div>
     </footer>
 

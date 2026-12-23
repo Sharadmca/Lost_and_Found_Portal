@@ -248,9 +248,12 @@
           </form>
         </div>
       </div>
-      <div class="copyright">
-        <p>Copyright © 2024 Lost and Found Portal. All rights reserved.</p>
-      </div>
+<!-- Year Automatically updated -->
+  <p>Copyright © <span id="year"></span> Lost and Found Portal. All rights reserved.</p>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
     </div>
   </footer>
 
