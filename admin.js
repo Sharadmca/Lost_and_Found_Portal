@@ -1,6 +1,6 @@
 /* =========================================================
    admin.js – Admin panel (frontend-only demo)
-   Demo login:  admin / admin123   (NOT real security – see note in README/answer)
+   Demo login:  admin / admin123  
    ========================================================= */
 document.addEventListener('lf:ready', () => {
   'use strict';
